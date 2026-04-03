@@ -2,6 +2,10 @@ package main
 
 import "testing"
 
+func Sum(a int, b int) int{
+    return a + b
+}
+
 func TestSum(t *testing.T) {
         cases := []struct {
             name string
